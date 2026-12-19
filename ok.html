@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Επόμενη Στάση — Stand-up Comedy</title>
+  <style>
+    :root {
+      --bg: #0f1021;
+      --card: #181a34;
+      --gold: #d4af37;
+      --text: #f5f6fa;
+      --muted: #b8bdd4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: radial-gradient(circle at top, #252852, var(--bg));
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .ticket {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 2px solid var(--gold);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,.45);
+    }
+    .header {
+      padding: 20px 22px 14px;
+      border-bottom: 1px dashed rgba(212,175,55,.45);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 8px; font-size: 22px; line-height: 1.25; }
+    .meta { color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .art { padding: 14px 22px; }
+    .art img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      border: 1px solid rgba(212,175,55,.3);
+    }
+    .actions {
+      padding: 0 22px 22px;
+      display: grid;
+      gap: 10px;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+    .btn-primary { background: var(--gold); color: #121324; }
+    .btn-secondary {
+      border: 1px solid rgba(212,175,55,.55);
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="ticket">
+    <div class="header">
+      <div class="tag">2 Εισιτήρια • Κερασμένη Διαδρομή</div>
+      <h1>Μιχάλης Σεβαστέρης — Τα Καλύτερα</h1>
+      <div class="meta">
+        14 Ιαν 2027, 21:00<br>
+        Λοσάντζελε Comedy Club — Κορυζή 4, Αθήνα
+      </div>
+    </div>
+
+    <div class="art">
+      <img src="custom.jpg" alt="Custom εισιτήριο" />
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.more.com/order-details/f28c1b8a-20af-4c9f-9cd1-b52500c99585/" target="_blank" rel="noopener">
+        Άνοιγμα κανονικών εισιτηρίων
+      </a>
+      <a class="btn btn-secondary" href="https://maps.google.com/?q=Κορυζή+4,+Αθήνα" target="_blank" rel="noopener">
+        Οδηγίες στο χάρτη
+      </a>
+    </div>
+  </main>
+</body>
+</html>
